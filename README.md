@@ -4,6 +4,18 @@
 
 [**Chơi KESHIKI v14 trên trình duyệt**](https://keshiki-15-test.kh-ng-gian-l-5430.chatgpt.site/)
 
+## Ảnh trong game
+
+*Ba ảnh do Đạt chụp trong KESHIKI.*
+
+![Hoàng hôn rực hồng giữa hai hàng cây, nhìn qua cổng torii trắng](./keshiki-hoang-hon-cong-torii.png)
+
+**Hoàng hôn qua cổng torii.** Ánh chiều xuyên qua tán cây, hai lồng đèn đá dẫn mắt về phía cổng.
+
+| Đêm ở phố ven đường ray | Hóa chim qua cổng son mùa Đông |
+| --- | --- |
+| ![Nhà ven đường ray lên đèn dưới bầu trời đêm](./keshiki-dem-pho-truoc-duong-ray.png) | ![Hàng cổng torii đỏ trên triền núi phủ tuyết nhìn từ trên cao](./keshiki-bay-qua-cong-son-mua-dong.png) |
+
 ## Trong game có gì?
 
 | Cảnh | Khung hình đáng thử |
